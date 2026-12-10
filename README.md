@@ -1,2 +1,2 @@
 # Netflix_titles_kaggle
-A Cleaned Dataset of Netflix titles dataset from Kaggle.
+Netflix Movies and TV Shows dataset cleaning and preprocessing using Microsoft Excel.
